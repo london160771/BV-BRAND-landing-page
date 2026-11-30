@@ -11,7 +11,7 @@ gsap.ticker.lagSmoothing(0)
 
 const LINKS = {
   shop: 'https://thebvbrand.bumpa.shop/',
-  whatsapp: 'https://wa.me/message/I4WCG2JNR4AMC1',
+  whatsapp: 'https://wa.me/2347026582145',
   instagram: 'https://www.instagram.com/thebvbrand',
   tiktok: 'https://tiktok.com/@thebvbrand',
   email: 'mailto:thebvbrandd@gmail.com',

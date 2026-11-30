@@ -51,7 +51,7 @@ GSAP + ScrollTrigger in matchMedia with cleanup. Lenis desktop-only and only und
 
 Video is muted and playsInline, pauses when out of view or document hidden, and has a visible pause/play button. Below-fold films attach their sources only near the viewport. Reduced motion and save-data start on posters and require explicit play. Lifestyle used once as a video; later lifestyle media are actual extracted film frames to avoid duplicate video decoders. Posters and frame derivatives are from supplied footage. Product derivatives have responsive widths and fixed aspect ratios.
 
-Primary destination: https://thebvbrand.bumpa.shop/. Secondary: https://wa.me/message/I4WCG2JNR4AMC1. No invented product facts, founding history, pricing or materials.
+Primary destination: https://thebvbrand.bumpa.shop/. Secondary: https://wa.me/2347026582145. No invented product facts, founding history, pricing or materials.
 
 ## Review scope
 
